@@ -2,7 +2,7 @@ TG1 --- Modelo de Caso de Uso
 Sistema de Gerenciamento de Biblioteca
 Aluno: Bruno Celio Stelzer Ferreira
 RA:10353477
-![alt](url)
+
 Entrega: Modelo de caso de uso
 Versão: 1.0
 1. Visão geral do sistema
